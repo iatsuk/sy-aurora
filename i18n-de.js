@@ -33,7 +33,7 @@ Object.assign(window.AURORA_TRANSLATIONS_DE ||= {}, {
   "or": "oder",
   "Radio identity": "Funkkennung",
   "Call sign": "Rufzeichen",
-  "The identifiers are being transferred from Rassvet to Aurora. Public AIS databases may continue to show the previous vessel name until their records catch up.": "Die Kennungen werden von Rassvet auf Aurora übertragen. Öffentliche AIS-Datenbanken können den früheren Schiffsnamen noch anzeigen, bis ihre Datensätze aktualisiert sind.",
+  "The identifiers were transferred from Rassvet to Aurora.": "Die Kennungen wurden von Rassvet auf Aurora übertragen.",
   "Sailing blog · Deelstuff": "Segelblog · Deelstuff",
   "Live channel": "Live-Kanal",
   "This boat": "Diese Yacht",

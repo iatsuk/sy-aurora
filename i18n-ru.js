@@ -33,7 +33,7 @@ Object.assign(window.AURORA_TRANSLATIONS_RU ||= {}, {
   "or": "или",
   "Radio identity": "Радиоданные",
   "Call sign": "Позывной",
-  "The identifiers are being transferred from Rassvet to Aurora. Public AIS databases may continue to show the previous vessel name until their records catch up.": "Идентификаторы переносятся с Rassvet на Aurora. Публичные AIS-базы ещё некоторое время могут показывать прежнее имя судна, пока их записи не обновятся.",
+  "The identifiers were transferred from Rassvet to Aurora.": "Идентификаторы перенесены с Rassvet на Aurora.",
   "Sailing blog · Deelstuff": "Парусный блог · Deelstuff",
   "Live channel": "Live-канал",
   "This boat": "Эта яхта",

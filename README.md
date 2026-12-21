@@ -235,7 +235,7 @@ Current identifiers:
 - MMSI: `218032280`
 - ATIS: `9211102996`
 
-During the radio-licence transfer, external AIS databases may temporarily continue to show the previous vessel name.
+The radio identifiers were transferred from Rassvet to Aurora; MarineTraffic and VesselFinder list MMSI `218032280` as AURORA.
 
 ## Hull 165 ownership record used on the site
 
